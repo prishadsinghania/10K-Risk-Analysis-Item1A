@@ -1,0 +1,32 @@
+{
+  "Technology": {
+    "0": "Cloud & Infrastructure",
+    "1": "Software & Platforms",
+    "2": "Hardware & Manufacturing",
+    "3": "Digital Advertising",
+    "4": "Cybersecurity",
+    "5": "AI & Machine Learning",
+    "6": "E-commerce & Retail",
+    "7": "Consumer Electronics"
+  },
+  "Finance": {
+    "0": "Banking & Lending",
+    "1": "Investment Management",
+    "2": "Trading & Markets",
+    "3": "Payment Systems",
+    "4": "Regulatory Compliance",
+    "5": "Credit Risk",
+    "6": "Interest Rate Risk",
+    "7": "Operational Risk"
+  },
+  "Healthcare": {
+    "0": "Drug Development",
+    "1": "Clinical Trials",
+    "2": "Regulatory (FDA)",
+    "3": "Insurance & Reimbursement",
+    "4": "Manufacturing & Supply",
+    "5": "Intellectual Property",
+    "6": "Market Competition",
+    "7": "Patient Safety"
+  }
+}

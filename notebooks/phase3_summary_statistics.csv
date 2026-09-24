@@ -1,0 +1,12 @@
+Metric,Value
+Total Documents,397
+Optimal Topics (k),12
+Coherence Score,0.6014
+Average Topic Confidence,0.930
+Chi-Square Statistic,707.91
+Chi-Square p-value,1.66e-135
+Most Common Topic,Drug_Development_Regulatory
+Least Common Topic,Electric_Vehicles_Manufacturing
+Finance-Dominant Topics,"Banking, Investment Banking, Payment Networks"
+Healthcare-Dominant Topics,"Drug Development, Healthcare Insurance"
+Technology-Dominant Topics,"Enterprise Software, Digital Advertising"

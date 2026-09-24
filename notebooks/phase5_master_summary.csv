@@ -1,0 +1,18 @@
+Category,Metric,Value
+Dataset,Total Documents,397
+Dataset,Companies,44
+Dataset,Years Covered,2015-2024
+Dataset,Sectors,3
+Topic Modeling,Optimal Topics (k),12
+Topic Modeling,Coherence Score,0.601
+Topic Modeling,Avg Topic Confidence,0.930
+L-M Sentiment,Negative Ratio (mean),0.0027
+L-M Sentiment,Uncertainty Ratio (mean),0.0016
+L-M Sentiment,Litigious Ratio (mean),0.0009
+L-M Sentiment,Constraining Ratio (mean),0.0015
+Readability,Flesch Reading Ease (mean),13.65
+Readability,F-K Grade Level (mean),18.48
+Readability,Gunning Fog (mean),21.85
+Linguistic,Avg Sentence Length,36.0
+Linguistic,Lexical Diversity (mean),0.1500
+Classification,Sector Prediction Accuracy,51.2%

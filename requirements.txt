@@ -1,0 +1,26 @@
+# Data collection
+requests
+beautifulsoup4
+tqdm
+
+# Core
+numpy
+pandas
+scipy
+
+# NLP
+nltk
+spacy            # then: python -m spacy download en_core_web_sm
+gensim
+sentence-transformers
+textstat
+
+# Machine learning
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+matplotlib-venn
+
+jupyter

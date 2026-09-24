@@ -1,0 +1,13 @@
+topic_id,topic_label,n_documents,dominant_sector,expected_sector,sector_match,avg_confidence
+0,Electric_Vehicles_Manufacturing,6,Technology,Technology,True,0.99993676
+1,Technology_Infrastructure,10,Technology,Technology,True,0.99993116
+2,Pharmaceutical_Clinical_Trials,6,Healthcare,Healthcare,True,0.99996847
+3,Consumer_Tech_Retail,40,Technology,Technology,True,0.9998835
+4,Banking_Financial_Services,36,Finance,Finance,True,0.9999277
+5,Healthcare_Insurance,40,Healthcare,Healthcare,True,0.9999742
+6,Drug_Development_Regulatory,83,Healthcare,Healthcare,True,0.9999728
+7,Digital_Advertising_Cloud,19,Technology,Technology,True,0.9999571
+8,Investment_Banking_Trading,41,Finance,Finance,True,0.99996024
+9,Payment_Networks,20,Finance,Finance,True,0.99993354
+10,Enterprise_Software_Cloud,73,Technology,Technology,True,0.999948
+11,Asset_Management_Investment,23,Finance,Finance,True,0.9999369

@@ -1,0 +1,11 @@
+# Intermediate DataFrame checkpoints (~220 MB each, exceed GitHub's 100 MB limit).
+# Regenerate by running the notebooks in order.
+notebooks/df_phase*.pkl
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+~$*

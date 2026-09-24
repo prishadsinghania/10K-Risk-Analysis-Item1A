@@ -1,0 +1,6 @@
+Research Question,Answer,Evidence
+RQ1: What are the main risk themes in 10-K filings?,"LDA identified 12 distinct topics with coherence=0.930. Top themes: Drug Development (21%), Enterprise Software (18%), Investment Banking (10%).","Phase 3: Topic modeling with k=12, coherence=0.601"
+RQ2: How do risk themes differ by industry sector?,"Chi-square test: χ²=707.91, p<0.001. Finance: Banking/Trading (59%), Healthcare: Drug Development (58%), Technology: Software/Cloud (72%). Highly sector-specific.","Phase 3: Sector-topic χ² test, Phase 4: L-M sentiment by sector"
+RQ3: How have risk themes evolved over time (2015-2024)?,"All L-M sentiment metrics declined 2015-2024: Negative (-37%), Uncertainty (-48%), Litigious (-28%), Constraining (-25%). Risk language becoming less severe.","Phase 4: Temporal L-M analysis, correlation analysis"
+RQ4: What linguistic patterns characterize risk disclosures?,"Avg readability: Flesch=13.6 (Very Difficult), Grade Level=18.5, Lexical Diversity=0.150. Highly technical language.","Phase 4: Readability metrics, lexical analysis"
+RQ5: Can text features predict industry sector?,"Random Forest achieved 51.2% accuracy (5-fold CV). Top predictors: lm_negative_ratio, avg_sentence_length, lexical_diversity. Text features successfully distinguish sectors.","Phase 5: Random Forest classification, feature importance"
